@@ -16,7 +16,6 @@ So basically revisit our competitors. See  [Home](https://github.com/tarrie/tarr
         - Idea: When a user email blast they can CC their email on Tarrié and then we can parse the email for relevant information once it gets to our server. (name, date, location, picture) Now it is on our site and people can find event. There are some slight problems w/ this idea since permissions of who can see the event will not be set. Also, getting the date of an event and location from unstructured text source can be hard... Apple already does this sort of by automatically highlighting dates and sometimes location in an email and asking if we want to add to calendar, but what about the location?
             - This may be a machine learning problem. Could be a tractable problem since the name of event is usually in the email title. 
             - Or have the first user who receives the email blast and adds it to their Tarrie to input the relevant information into the Tarrie database by hand -- link back to real group -- in case of things not being correctly labeled. This is called crowdsourcing. 
-        - I'm not sure how important this is actually, or why Tarzia seemed to think it was so important. hmmmm
 
 ## Summary
 
