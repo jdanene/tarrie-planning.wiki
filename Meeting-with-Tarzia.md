@@ -2,7 +2,6 @@
 
 So basically revisit our competitors. See  [Home](https://github.com/tarrie/tarrie-planning/wiki) for current list. 
 
-
 ## A problem with social-media type applications is adoption. So the below recommendations address this in some way or another. 
 1. Critical Component: Integrate existing calendar into application by primarily using the Open-Source Calendar API protocol called `CalDav', which is a protocol for specifying calenders. 
     - Goal: People can participate without signing up. Make it very easy for people to create a `CalDav' account by implementing a tutorial/walkthrough. 
