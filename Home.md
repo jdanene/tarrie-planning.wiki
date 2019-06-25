@@ -1,5 +1,12 @@
 Welcome to the tarrie-planning wiki!
 
+## Competitors
+- HighKey at USC **major competitor** 
+- Basecamp at USC
+- CampusGroups at Berkely. 
+- 
+
+
 ## Project Idea
 [PowerPt Link](https://docs.google.com/presentation/d/1aln2Kjas3WEoiwd5s-2PKTkIxTD2xTAzs4Nr4Rm503U/edit?usp=sharing)
 
