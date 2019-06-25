@@ -19,11 +19,18 @@ So basically revisit our competitors.
 
 ## Summary
 
-#### Common Theme
+#### Common Theme. 
 1. Integrate with existing critical entrenched tech as much as possible (Calendar, Email)
 2. Make it so stubborn people who are in love with entrenched tech can still contribute to our platform w/o downloading anything. (Calendar, Email)
 3. Simplify the services, affordances, etc., in critical entrenched that matter for event advertising (email) and organization (calendar) and put it in our tech. So the transition is smooth and we have the rich interface that users need and expect. 
+4. Make it for people who don't really want to learn the new tech and aren't part of the platform to still advertise their product on our platform w/ little effort. This is basically the email bot idea. 
 
 #### These themes tackled the problem of `adoption.` Getting general user adoption is a key problem that needs to be solved w/ social media type applications. 
+
 #### Rapid Prototyping:
-So some of these features do not need to be implemented immediately. For instance, the parsing of events sent via email -- as long as the sender CC's the group email WE CAN PARSE THE INFORMATION BY HAND? Why? We need to build a product quickly to ***convince*** people that it is a good idea. 
+So some of these features do not need to be implemented immediately. For instance, the parsing of events sent via email -- as long as the sender CC's the group email WE CAN PARSE THE INFORMATION BY HAND? Why? We need to build a product quickly to ***convince*** people that it is a good idea. So, pivot quickly, people have this, don't like this, remove it. Be hacky at first to get the minimal viable product out
+
+### Identify the key users of this group
+I'm not sure about this I split this up into senders and receivers. Senders would be people who run mailing-lists for different groups like University Admins, and also anyone who runs a student group. Receivers would be anyone who wants to know whats going on. .... but Tarzia said this was too general 
+
+However, Tarzia was satisfied with me re-shifting the focus from commercial buildings + universities to just universities. 
