@@ -24,7 +24,7 @@ So basically revisit our competitors. See  [Home](https://github.com/tarrie/tarr
 1. Integrate with existing critical entrenched tech as much as possible (Calendar, Email)
 2. Make it so stubborn people who are in love with entrenched tech can still contribute to our platform w/o downloading anything. (Calendar, Email)
 3. Simplify the services, affordances, etc., in critical entrenched that matter for event advertising (email) and organization (calendar) and put it in our tech. So the transition is smooth and we have the rich interface that users need and expect. 
-4. Make it for people who don't really want to learn the new tech and aren't part of the platform to still advertise their product on our platform w/ little effort. This is basically the email bot idea. 
+4. Make it for people who don't really want to learn the new tech and aren't part of the platform to still advertise their product on our platform w/ little effort. This is the motivation for the email bot idea. 
 
 #### These themes tackled the problem of `adoption.` Getting general user adoption is a key problem that needs to be solved w/ social media type applications. 
 
