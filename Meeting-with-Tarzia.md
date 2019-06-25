@@ -34,3 +34,8 @@ So some of these features do not need to be implemented immediately. For instanc
 I'm not sure about this I split this up into senders and receivers. Senders would be people who run mailing-lists for different groups like University Admins, and also anyone who runs a student group. Receivers would be anyone who wants to know whats going on. .... but Tarzia said this was too general 
 
 However, Tarzia was satisfied with me re-shifting the focus from commercial buildings + universities to just universities. 
+
+After we identify key users keep testing product on a sample of these key users
+- Bruce Lindvall -- Guy we already interviewed. 
+- Brianna Mello -- According to Tarzia email blast CS faculty with shit all the time-
+- Susan Jackman - Administrative Director of Kellogg Phd Program. 
