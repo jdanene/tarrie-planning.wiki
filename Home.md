@@ -1,10 +1,10 @@
 Welcome to the tarrie-planning wiki!
 
 ## Competitors
-- HighKey at USC **major competitor** 
+- HighKey at USC **(major competitor)** 
 - Basecamp at USC
-- CampusGroups at Berkely. 
-- 
+- CampusGroups at Berkeley. 
+- EventBrite
 
 
 ## Project Idea
