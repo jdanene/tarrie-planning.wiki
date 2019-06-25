@@ -6,11 +6,14 @@
     - Goal: Essential feature is to integrate application with native calendars as much as possible so people won't actually have to download the application. Events just `magically' appear and sh*t. Get alerts for events -- Push notifications-- integrate alerts w/ native calendar. 
     - I'm actually not sure how to do this or if such integration is possible so we need to look into what we can actually do w/ this `CalDav' protocol. 
 2. Critical Component: When a user is creating an event allow for the `invites' to be sent within the application and via `email blast'. **In the email have a link to create account in Tarrié**
-3. Critical Component: Old people may not want to adapt the app so integrate as smoothly with the tools they already use, specifically email. Integrate app w/ email as much as possible. 
+3. Critical Component: Old people may not want to adapt the app so integrate as smoothly with the tools they already use, specifically email. Basically, sending emails so intrenched useful to have a bot parse the email, categorize it, make it. Essentially we want to integrate app w/ email as much as possible. 
     - Make email blasting via the app as smooth as possible
         - The interface for Outlook is robust and rich take key elements dumb it down allow users to do the same stuff w/ less clutter
     - Allow users to email blast the usual way but somehow make it easy for them to input this information into the app. 
-        - Idea: When a user email blast they can CC their email on Tarrié and then we can parse the email for relevant information once it gets to our server. (name, date, location, picture) Now it is on our site and people can find event. There are some slight problems w/ this idea since permissions of who can see the event will not be set. 
+        - Idea: When a user email blast they can CC their email on Tarrié and then we can parse the email for relevant information once it gets to our server. (name, date, location, picture) Now it is on our site and people can find event. There are some slight problems w/ this idea since permissions of who can see the event will not be set. Also, getting the date of an event and location from unstructured text source can be hard... Apple already does this sort of by automatically highlighting dates and sometimes location in an email and asking if we want to add to calendar, but what about the location?
+            - This may be a machine learning problem
+            - Or have the first user who receives the email blast and adds it to their Tarrie to input the relevant information into the Tarrie database by hand -- link back to real group -- in case of things not being correctly labeled. This is called crowdsourcing. 
+        - I'm not sure how important this is actually, or why Tarzia seemed to think it was so important. hmmmm
 
 
 
