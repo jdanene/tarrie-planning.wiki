@@ -1,9 +1,9 @@
 ## Find purpose built event sharing platforms and find out what they do and what they don't do. So basically revisit our competitors.
 
 ## A problem with social-media type applications is adoption. So the below recommendations address this in some way or another. 
-1. Critical Component: Integrate existing calendar into application by primarily using the Open-Source Calendar API protocol called `CardDav', which is a protocol for specifying calenders. 
-    - Goal: People can participate without signing up. Make it very easy for people to create a `CardDav' account by implementing a tutorial/walkthrough. 
-    - Goal: Essential feature is to integrate application with native calendars as much as possible so people won't actually have to download the application. Events just `magically' appear and sh*t. Get alerts for events -- Push notifications-- integrate alerts w/ natuv calendar. 
-    - I'm actually not sure how to do this or if such integration is possible so we need to look into what we can actually do w/ a this `CardDav' protocol. 
+1. Critical Component: Integrate existing calendar into application by primarily using the Open-Source Calendar API protocol called `CalDav', which is a protocol for specifying calenders. 
+    - Goal: People can participate without signing up. Make it very easy for people to create a `CalDav' account by implementing a tutorial/walkthrough. 
+    - Goal: Essential feature is to integrate application with native calendars as much as possible so people won't actually have to download the application. Events just `magically' appear and sh*t. Get alerts for events -- Push notifications-- integrate alerts w/ native calendar. 
+    - I'm actually not sure how to do this or if such integration is possible so we need to look into what we can actually do w/ a this `CalDav' protocol. 
     - In the ip
-2. Critical Component: When a user is creating an event allow for the `invites' to be sent within the application and via `email blast'. ***In the email ***
+2. Critical Component: When a user is creating an event allow for the `invites' to be sent within the application and via `email blast'. **In the email have a link to create account in Tarrié**
