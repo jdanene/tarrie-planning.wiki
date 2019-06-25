@@ -5,6 +5,7 @@ Welcome to the tarrie-planning wiki!
 - Basecamp at USC
 - CampusGroups at Berkeley. 
 - EventBrite
+- Google Groups (For Email Blasting)
 
 
 ## Project Idea
