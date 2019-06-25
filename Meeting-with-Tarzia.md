@@ -1,4 +1,6 @@
-## Find purpose built event sharing platforms and find out what they do and what they don't do. So basically revisit our competitors.
+## Find purpose built event sharing platforms and find out what they do and what they don't do. 
+
+So basically revisit our competitors.
 
 ## A problem with social-media type applications is adoption. So the below recommendations address this in some way or another. 
 1. Critical Component: Integrate existing calendar into application by primarily using the Open-Source Calendar API protocol called `CalDav', which is a protocol for specifying calenders. 
