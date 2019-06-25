@@ -2,10 +2,15 @@ Welcome to the tarrie-planning wiki!
 
 ## Competitors
 - HighKey at USC **(major competitor)** 
+    - A really nice form/walk-through for creating an event. Both the design and logical information that it gets are nice. 
+    - A snapchat/insta type feature so people can see what's going on at the event as it is happening. 
 - Basecamp at USC
 - CampusGroups at Berkeley. 
 - EventBrite
 - Google Groups (For Email Blasting)
+    -logical information that it gets are nice. 
+- Microsoft Teams + Outlook 
+- Facebook
 
 
 ## Project Idea
