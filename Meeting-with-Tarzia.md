@@ -17,6 +17,9 @@
 
 
 
+#### Common Theme
+1. Integrate with existing critical entrenched tech as much as possible (Calendar, Email)
+2. Make it so stubborn people who are in love with entrenched tech can still contribute to our platform w/o downloading anything. (Calendar, Email)
+3. Simplify the services, affordances, etc., in critical entrenched that matter for event advertising (email) and organization (calendar) and put it in our tech. So the transition is smooth and we have the rich interface that users need and expect. 
 
-
-
+#### These themes tackled the problem of `adoption.` Getting general user adoption is a key problem that needs to be solved w/ social media type applications. 
