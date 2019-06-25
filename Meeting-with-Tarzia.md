@@ -17,7 +17,7 @@ So basically revisit our competitors.
             - Or have the first user who receives the email blast and adds it to their Tarrie to input the relevant information into the Tarrie database by hand -- link back to real group -- in case of things not being correctly labeled. This is called crowdsourcing. 
         - I'm not sure how important this is actually, or why Tarzia seemed to think it was so important. hmmmm
 
-
+## Summary
 
 #### Common Theme
 1. Integrate with existing critical entrenched tech as much as possible (Calendar, Email)
