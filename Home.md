@@ -2,6 +2,7 @@ Welcome to the tarrie-planning wiki!
 
 ## Tentative Timeline
 - Thursday (7/4): Meeting with Ryan try to fill out the `Startup template'
+    - If you go through Lesson 3 (Udacity Link) at 1.5x speed it will take like 30min to understand what to put in the template. 
 - Friday (7/5): Meeting with Tarzia get feedback on template and advice for tools/tech we should use. 
 - Wednesday (7/10): Finish whatever Tarzia suggests that has nothing to do with coding, also finish Agile reading and other reading so we can finally start coding again. 
 
@@ -10,7 +11,8 @@ Problems?
 
 ## Resources for organizing the project
 - [Udacity How to Build a Startup](https://www.udacity.com/course/how-to-build-a-startup--ep245)
-    - Similar to `Lean Startup' but more structure and can get through more material quicker by watching vid's at x1.5 speed. Link to the template we need to fill out is here [Startup Template]()
+    - Similar to `Lean Startup' but more structure and can get through more material quicker by watching vid's at x1.5 speed. Found the link because a class at Kellogg literally goes through the whole thing... which is weird but helpful for us!  
+    - Link to the template we need to fill out is here [Startup Template](https://github.com/tarrie/tarrie-planning/blob/master/Startup_template.pdf). 
 - [Lean Startup](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898)
     - download at libgen.io, at-least for me this is a slow read probably not going to finish it. 
 - [Design Pattern for building web-app with alot of parts - Twelve Factor App](https://12factor.net/)
