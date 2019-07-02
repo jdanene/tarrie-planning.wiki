@@ -16,6 +16,7 @@ Problems?
 - [Lean Startup](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898)
     - Download for free at libgen.io. For me this is a slow read probably not going to finish it. 
 - [Design Pattern for building web-app with alot of parts - Twelve Factor App](https://12factor.net/)
+    - [12 factor- in plain ole' english](http://www.clearlytech.com/2014/01/04/12-factor-apps-plain-english/)
 - [Agile Link](http://www.agilenutshell.com/videos)
     -  Taken from EECS 394 with Reisbeck. There's definitely more concise links that can give you the gist of it floating around, and in fact I have not watched one of the videos. I watched a 45min video provided to me by IBM, but I'll probably watch some more before we start coding again, and I was considering this link as a candidate. 
 
