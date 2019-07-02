@@ -14,7 +14,7 @@ Problems?
     - Similar to `Lean Startup' but more structure and can get through more material quicker by watching vid's at x1.5 speed. Found the link because a class at Kellogg literally goes through the whole thing... which is weird but helpful for us!  
     - Link to the template we need to fill out is here [Startup Template](https://github.com/tarrie/tarrie-planning/blob/master/Startup_template.pdf). 
 - [Lean Startup](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898)
-    - download at libgen.io, at-least for me this is a slow read probably not going to finish it. 
+    - Download for free at libgen.io. For me this is a slow read probably not going to finish it. 
 - [Design Pattern for building web-app with alot of parts - Twelve Factor App](https://12factor.net/)
 - [Agile Link](http://www.agilenutshell.com/videos)
     -  Taken from EECS 394 with Reisbeck. There's definitely more concise links that can give you the gist of it floating around, and in fact I have not watched one of the videos. I watched a 45min video provided to me by IBM, but I'll probably watch some more before we start coding again, and I was considering this link as a candidate. 
