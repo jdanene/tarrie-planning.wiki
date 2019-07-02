@@ -7,7 +7,7 @@ Welcome to the tarrie-planning wiki!
 - Wednesday (7/10): Finish whatever Tarzia suggests that has nothing to do with coding, also finish Agile reading and other reading so we can finally start coding again. 
 
 Problems?
-- Not sure how to do competitor research. Like ok look for what they do well, but what else? Need more structure. 
+- Not sure how to do competitor research. Like ok, look for what they do well but what else? Need more structure. Maybe as I go through Udacity link they will tell me, or it might be in the `Lean Dev' book
 
 ## Resources for organizing the project
 - [Udacity How to Build a Startup](https://www.udacity.com/course/how-to-build-a-startup--ep245)
