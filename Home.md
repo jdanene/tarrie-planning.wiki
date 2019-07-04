@@ -13,7 +13,7 @@ Problems?
 - [Udacity How to Build a Startup](https://www.udacity.com/course/how-to-build-a-startup--ep245)
     - Similar to `Lean Startup' but more structure and can get through more material quicker by watching vid's at x1.5 speed. Found the link because a class at Kellogg literally goes through the whole thing... which is weird but helpful for us!  
     - Link to the template we need to fill out is here [Startup Template](https://github.com/tarrie/tarrie-planning/blob/master/Startup_template.pdf). 
-    - This might be a better resource than udacity; more concise covers same material even links to same videos [better resource](https://sites.google.com/a/wcastl.org/the-westminster-school-of-business-and-communication/introductiontobusiness)
+    - This might be a better resource than udacity; more concise covers same material even links to same videos [link](https://sites.google.com/a/wcastl.org/the-westminster-school-of-business-and-communication/introductiontobusiness)
 - [Lean Startup](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898)
     - Download for free at libgen.io. For me this is a slow read probably not going to finish it. 
 - [Design Pattern for building web-app with alot of parts - Twelve Factor App](https://12factor.net/)
