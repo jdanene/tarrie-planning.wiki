@@ -99,9 +99,9 @@ Students post events and others are able to find out what's happening on their c
 - If I were at USC I would probably be able to see events happening this week, but jumping around in time does not seem to be a functionality. So, it seems that the events that this app supports are for the short/immediate time horizon. 
 - Notice that HighKey does not tell you to add friends or contacts or promote and doesn't seem to have a on-boarding process. This functionality could really help its 'word-of-mouth' channel as indicated by Slack
 <img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Screen-Shot-2018-10-03-at-7.15.18-AM.png" />
-- Its just a really simple design really. 
 
-<img src="https://i.imgur.com/aaXawar.jpg" width="400" height="200" />
+Screenshots from App store since HighKey unusable currently
+<img src="https://i.imgur.com/aaXawar.jpg" width="400" height="300" />
 
 ## Facts about HighKey
 - In the first semester the app reached over half the undergraduate population with more then 10K active users so 50% campus saturation. 
@@ -126,10 +126,17 @@ A big part will be buying tickets in-app. Host are excited because they can chan
 * HighKey initial marketing strategy was brilliant. Find a few houses throwing parties in the first week that basically charge money at the door. Have these host post on highkey and then distribute 4k fliers. The host make money they tell other host, and students know to download highkey for the events they like
     - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. *With this strategy we should expect pickup of the app to be rapid, make sure server doesn't crash like it did for HighKey*
 * The form submission for HighKey is really simple and nice so a tutorial isn't needed but the color scheme of the app is just off. If you read the Slack Case Study the color scheme and feel were a huge issue, especially for enterprise software which is usual bland... Their color scheme verbatim matches a game and invokes certain feelings. 
-* HighKey integrates snapchat features. So when you click an event you can see live stories of whats happening at the event, and their is also a snapchat like map where you can see different events going on and jump into the stories. 
+* HighKey integrates snapchat features. So when you click an event you can see live stories of whats happening at the event, and they also have a snapchat like map where you can see different events going on and jump into the stories. 
 * HighKey lacks functionality if people are not on the other-side
     - Tarrie will atleast have a way to organize your email blasts and organize your event within your team/group. 
-
+* HighKey is solely location based so even if I wanted to check out what was going on in USC I would not be able to
+* On AppStore there are some complaints about security and exclusivity since non-affiliated members can "ruin the security and safety of an event." Basically anyone around USC can download HighKey and use its to find parties
+    - Tarrie will not suffer from this since for we verify northwestern emails, and also groups can post events to other groups that they are associated with. The "public board" will come later but obviously we have to think about how we should implement this. 
+    - So the model for Tarrie is like this: Groups can tell other groups to share an event. Then the other group can share the event with its subscribers and other groups (automatically if its from a trusted source, or manually). Then this cycle continues. 
+        - The original group should have power on who can share what. 
+            - So if you trust a group (or person) that you are connected to then that group and its members can share with whoever they want
+            - If you don't trust a group (default setting) then if you share with a group only the subscribers of the group you are sharing with can see the event, the event can't be shared with others. 
+ 
 Link 
 - [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
 -  [Highkey Social Media is a game changer](https://medium.com/@jwhitesidelaweekly/highkey-social-media-app-is-a-game-changing-innovation-d9f8fbe98829)
