@@ -122,7 +122,8 @@ A big part will be buying tickets in-app. Host are excited because they can chan
 * HighKey focuses a week in advance and on a specific subsection of events: parties + nightlife
     - The events posted on ours have little focus its organic and allowed free range
 * HighKey initial marketing strategy was brilliant. Find a few houses throwing parties in the first week that basically charge money at the door. Have these host post on highkey and then distribute 4k fliers. The host make money they tell other host, and students know to download highkey for the events they like
-    - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. 
+    - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. *With this strategy we should expect pickup of the app to be rapid, make sure server doesn't crash like it did for HighKey*
+
 
 Link 
 - [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
