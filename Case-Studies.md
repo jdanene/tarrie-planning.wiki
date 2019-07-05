@@ -92,4 +92,4 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 HighKey is an app that allows the users to chat publicily with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. 
 
 Picture below is upon first logging in
-![](https://i.imgur.com/fzIhFJI.jpg =250x250)
+<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://i.imgur.com/fzIhFJI.jpg" width="200" height="400" />
