@@ -36,7 +36,8 @@ Even inside the app the invitation CTA? (Call-to-Action) highlighted above all e
 - Slack asks you to invite team members right off the bat.
 - They make it easy to share the invitation link.
 - You can invite users through a unique URL that can be shared through email, social media or on any website.
-This social media app is optimized for word-of-mouth. 
+
+*Slack is optimized for word-of-mouth.*
 
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
