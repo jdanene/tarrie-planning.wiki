@@ -1,1 +1,0 @@
-- (Slack the `Email Killer' will change future of work)[https://time.com/4092354/how-e-mail-killer-slack-will-change-the-future-of-work/]
