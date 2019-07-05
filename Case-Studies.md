@@ -22,4 +22,5 @@ Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 re
 [Why Enterprise Social Networks like Yammer Fail](http://businessgoessocial.net/blog/why-enterprise-social-networks-like-yammer-fail-part-1/) 
 <br>
 
- 
+ Links
+- (Slack the `Email Killer' will change future of work)[https://time.com/4092354/how-e-mail-killer-slack-will-change-the-future-of-work/]
