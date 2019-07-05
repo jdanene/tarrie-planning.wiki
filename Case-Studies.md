@@ -93,7 +93,7 @@ HighKey is an app that allows the users to chat publicly with other users nearby
 <br>
 Students post events and others are able to find out what's happening on their campus -- the app identifies the hottest house parties throughout the week. In the main feed, they can see all events in chronological order. By licking the event window it takes them to detail page where they can find out location, party them, how many students going, organizer submit events and they take a look at each one and either approve or reject. 
 
-Picture below is upon first logging in <br>
+## Logging into the App
 <img src="https://i.imgur.com/fzIhFJI.jpg" width="200" height="400" />
 - overall the color scheme looks pretty wack but it is simple. There are two options create an event in the top right, and a link to the highkey page on instagram. 
 - If I were at USC I would probably be able to see events happening this week, but jumping around in time does not seem to be a functionality. So, it seems that the events that this app supports are for the short/immediate time horizon. 
