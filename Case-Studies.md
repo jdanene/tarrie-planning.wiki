@@ -95,6 +95,7 @@ Students post events and others are able to find out what's happening on their c
 
 ## Logging into the App
 <img src="https://i.imgur.com/fzIhFJI.jpg" width="200" height="400" />
+nm 
 - overall the color scheme looks pretty wack but it is simple. There are two options create an event in the top right, and a link to the highkey page on instagram. 
 - If I were at USC I would probably be able to see events happening this week, but jumping around in time does not seem to be a functionality. So, it seems that the events that this app supports are for the short/immediate time horizon. 
 - Notice that HighKey does not tell you to add friends or contacts or promote and doesn't seem to have a on-boarding process. This functionality could really help its 'word-of-mouth' channel as indicated by Slack
