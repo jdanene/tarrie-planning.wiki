@@ -41,9 +41,12 @@ Even inside the app the invitation CTA? (Call-to-Action) highlighted above all e
 <br> <br>
 Give away so much value that your users can’t live without you. Make a product and experience amazing enough that they’ll want to tell all their friends about you. Make it easy for people to begin using your product and get friends and colleagues on it. Competitors might be able to clone basic features, but they can’t clone the community. Really highlight the invite/share link above all else and push it on the user to do this immediately through on-boarding and as they use the app. <br> <br>
 
-##### Slack's Value Proposition
+#### Slack's Value Proposition
 Slack’s team communication has a very clear value proposition: it reduces the time and effort of team communication so everyone can get the info they need just in time. Thus, working feels more smooth and productive.'
 <img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Slack-market-and-product.png" /> <br>
+ - Slack apparently has good time-to-value (amount of time it takes a new customer to realize value from your product.) which doesn’t only target an individual but a whole team.
+- broad value proposition – everyone on the team gets the same benefit of increased productivity and shorter times of receiving information.
+- Slack managed to get all of those channels to percolate down to the holy grail of channels – word of mouth.
 
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
@@ -53,6 +56,13 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 - Does the pricing model align with brand customer-centricity?
 - Does it surprise the user in positive way?
 - Is it likely that a customer will recommend the product? (Unusual things are often shared more.) 
+- In terms of channels (how customers access the product) most of the users are coming to the website by directly typing slack.com into the browser. 
+    - ***Product Channel FIT*** Any business uses one or more channels to get users or revenue.Unusual to expect that traffic or users are going to be distributed evenly across different channels. The companies that really make it work find one channel that brings in 70% or more users.
+        - Virality – DropBox storage referral program and Harry’s shaving waiting list
+        - SEO - search engine optimization
+        - User Generated Content (UGC) – Reddit, TripAdvisor, Twitter, Instagram
+            - Im not sure how this is a channel? People go to it for its user generated contact and thats how people sign up... Check!
+        - Sponsored Podcasts - Website builder Squarespace and Casper mattresses are known to sponsor podcast hosts who plug their products.
 
 ### Key points
 1. A metric to keep in mind how much time do users spend plugged into the app? This is called activation rate. 
@@ -69,6 +79,7 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 ### New Ideas?
 - Make each events its own `channel' so people can discuss the event, along with having a general chat for discussion as well. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
 - Potential problem with copying Slack searchable archive, workers leave a record of chatter they may regret. We want users to have a lot of freedom on the type of groups they can create and what can be said w/in group chat...
+- In terms of channels we should look into [User-Generated Content](https://blog.hootsuite.com/user-generated-content-ugc/). Like what this is all about and anything we should know about this since its the primary thing we will be relying on. 
 
  Links
 - [Slack Case Study 1](https://www.singlegrain.com/case-studies/growth-study-slack-the-fastest-business-app-growth-in-history/)
