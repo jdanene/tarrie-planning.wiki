@@ -65,7 +65,7 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
         - User Generated Content (UGC) – Reddit, TripAdvisor, Twitter, Instagram
             - Im not sure how this is a channel? People go to it for its user generated contact and thats how people sign up... Check!
         - Sponsored Podcasts - Website builder Squarespace and Casper mattresses are known to sponsor podcast hosts who plug their products.
-
+- On the product tier level, Slack has benefitted from clear pricing. But they also have a solution on the higher end of the spectrum — Slack Enterprise Grid. At SEG, companies manage multiple workspaces with increased security features.
 ### Key points
 1. A metric to keep in mind how much time do users spend plugged into the app? This is called activation rate. 
     - Slack's users, on average, spend 10 hours each weekday plugged into the application, which means for those who are already on it, getting work done increasingly looks like being in Slack. The CEO of Slack says this figure makes Slack worth more than its current valuation. 
