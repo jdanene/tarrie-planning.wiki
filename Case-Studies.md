@@ -87,3 +87,9 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 - [Slack Case Study 1](https://www.singlegrain.com/case-studies/growth-study-slack-the-fastest-business-app-growth-in-history/)
 - [Why Enterprise Social Networks like Yammer Fail](http://businessgoessocial.net/blog/why-enterprise-social-networks-like-yammer-fail-part-1/) 
 - [Slack the `Email Killer' will change future of work](https://time.com/4092354/how-e-mail-killer-slack-will-change-the-future-of-work/)
+
+# HighKey
+HighKey is an app that allows the users to chat publicily with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. 
+
+Picture below is upon first logging in
+<img src="https://i.imgur.com/fzIhFJI.jpg" />
