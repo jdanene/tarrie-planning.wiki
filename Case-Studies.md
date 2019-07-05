@@ -49,7 +49,9 @@ Slack’s team communication has a very clear value proposition: it reduces the 
 - Slack managed to get all of those channels to percolate down to the holy grail of channels – word of mouth.
 
 #### Slacks Revenue model and why others failed
-Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
+Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* So fremium model + strategic pricing seems pretty important. 
+<img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Mailchimp-product-tiering.jpeg" />
+
 Companies pay $6.67 to $12.50 per month per user--allows different parts of a business to set up different channels for discussions. In this channel, the information technology group talks. In that channel, marketing meets. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
 <br> <br>
 Fair Pricing: If you're using Slack on a paid account and one of your team members hasn’t logged in within a 10-day active window, Slack refunds your money. 
