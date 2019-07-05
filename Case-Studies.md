@@ -13,6 +13,7 @@ Slack's market was the same of other existing apps like Yammer, Campfire, and Hi
 - **Synchronized communication** and collaboration across multiple devices and platforms
 - **Integration with third-party apps*
 - **Customizable notifications and advanced search across Slack** 
+    - Slack preserves every comment in one easily searchable archive, and all those messages now skip your dreaded inbox.
 
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
