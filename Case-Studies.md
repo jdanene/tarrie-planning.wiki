@@ -62,7 +62,7 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
     - ***Product Channel FIT*** Any business uses one or more channels to get users or revenue.Unusual to expect that traffic or users are going to be distributed evenly across different channels. The companies that really make it work find one channel that brings in 70% or more users.
         - Virality – DropBox storage referral program and Harry’s shaving waiting list
         - SEO - search engine optimization
-        - User Generated Content (UGC) – Reddit, TripAdvisor, Twitter, Instagram
+        - ***User Generated Content*** (UGC) – Reddit, TripAdvisor, Twitter, Instagram
             - Im not sure how this is a channel? People go to it for its user generated contact and thats how people sign up... Check!
         - Sponsored Podcasts - Website builder Squarespace and Casper mattresses are known to sponsor podcast hosts who plug their products.
 - On the product tier level, Slack has benefitted from clear pricing. But they also have a solution on the higher end of the spectrum — Slack Enterprise Grid. At SEG, companies manage multiple workspaces with increased security features.
