@@ -90,8 +90,7 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 
 # HighKey
 HighKey is an app that allows the users to chat publicly with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. Highkey rates and identifies the best upcoming events and celebrations. 
-<br><br>
-
+<br>
 Students post events and others are able to find out what's happening on their campus -- the app identifies the hottest house parties throughout the week. In the main feed, they can see all events in chronological order. By licking the event window it takes them to detail page where they can find out location, party them, how many students going, organizer submit events and they take a look at each one and either approve or reject. 
 
 Picture below is upon first logging in <br>
