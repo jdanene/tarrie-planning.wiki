@@ -101,6 +101,8 @@ Students post events and others are able to find out what's happening on their c
 <img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Screen-Shot-2018-10-03-at-7.15.18-AM.png" />
 - Its just a really simple design really. 
 
+<img src="https://i.imgur.com/aaXawar.jpg" width="400" height="200" />
+
 ## Facts about HighKey
 - In the first semester the app reached over half the undergraduate population with more then 10K active users so 50% campus saturation. 
 - 25% of users log on daily almost 70% use it weekly w/ no churn (so long duration users)
@@ -117,13 +119,16 @@ They are thinking about features were you can engage with friends and plan your 
 A big part will be buying tickets in-app. Host are excited because they can change ticket prices based on demand. They are expanded to other schools primarily focusing on party schools, and their next target is University of Alabama. They will likely expand into night life more broadly at some point. In La, they have clubs, bars, and concerts interested in Highkey and want to post events on the app. THey feel it a natural transition for users to stay with Highkey once they graduate. 
 
 ### Takeaways + Thoughts?
-* HighKey has a clear route in what schools it will target -- Party schools. Hence, their next target being University of Alabama. 
+* HighKey has a clear route in what schools it will target -- Party schools. Hence, their next target being University of Alabama. They aggressively target the small nice of parties. 
     - We should probably target schools similar to Northwestern, prep-schools top 25. 
 * HighKey focuses a week in advance and on a specific subsection of events: parties + nightlife
-    - The events posted on ours have little focus its organic and allowed free range
+    - The events posted on ours have little focus its organic and allowed free range + allows looking forward weeks in advance. HighKey probably does this as well but I'm not sure. 
 * HighKey initial marketing strategy was brilliant. Find a few houses throwing parties in the first week that basically charge money at the door. Have these host post on highkey and then distribute 4k fliers. The host make money they tell other host, and students know to download highkey for the events they like
     - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. *With this strategy we should expect pickup of the app to be rapid, make sure server doesn't crash like it did for HighKey*
-
+* The form submission for HighKey is really simple and nice so a tutorial isn't needed but the color scheme of the app is just off. If you read the Slack Case Study the color scheme and feel were a huge issue, especially for enterprise software which is usual bland... Their color scheme verbatim matches a game and invokes certain feelings. 
+* HighKey integrates snapchat features. So when you click an event you can see live stories of whats happening at the event, and their is also a snapchat like map where you can see different events going on and jump into the stories. 
+* HighKey lacks functionality if people are not on the other-side
+    - Tarrie will atleast have a way to organize your email blasts and organize your event within your team/group. 
 
 Link 
 - [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
