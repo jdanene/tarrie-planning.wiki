@@ -17,7 +17,8 @@ Slack's market was the same of other existing apps like Yammer, Campfire, and Hi
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
 <br>
-[Why Enterprise Social Neworks like Yammer Fail](http://businessgoessocial.net/blog/why-enterprise-social-networks-like-yammer-fail-part-1/) 
+<br>
+[Why Enterprise Social Networks like Yammer Fail](http://businessgoessocial.net/blog/why-enterprise-social-networks-like-yammer-fail-part-1/) 
 <br>
 
  
