@@ -31,28 +31,36 @@ Limitations of a free account
 - Only able to connect to 10 third party or custom integration
 - File storage limit at 5gb (*Notice that Dropbox does something similar, and Apple does this as well with the cloud storage*)
 
-*An important point is the fact that Slack is a tool for connecting teams. As soon as you enter the desktop app, you’re prompted to invite your team members. INVITING  TEAM MEMBERS IS ONE OF THE STEPS OF THE ONBOARDING JOURNEY!* <br>
+*An important point is the fact that Slack is a tool for connecting teams. As soon as you enter the desktop app, you’re prompted to invite your team members. INVITING  TEAM MEMBERS IS ONE OF THE STEPS OF THE ONBOARDING JOURNEY!* <br> <br>
 Even inside the app the invitation CTA? (Call-to-Action) highlighted above all else
 - Slack asks you to invite team members right off the bat.
 - They make it easy to share the invitation link.
 - You can invite users through a unique URL that can be shared through email, social media or on any website.
 
-*Slack is optimized for word-of-mouth.*
-
+*Slack is optimized for word-of-mouth.* Their philosophy  was to brand Slack upon the notion of a product that people love. And if people love something, they will tell their friends, colleagues and peers about it. So both design + implicit suggestions to suggest. 
+<br> <br>
+Give away so much value that your users can’t live without you. Make a product and experience amazing enough that they’ll want to tell all their friends about you. Make it easy for people to begin using your product and get friends and colleagues on it. Competitors might be able to clone basic features, but they can’t clone the community.
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
 
 Companies pay $6.67 to $12.50 per month per user--allows different parts of a business to set up different channels for discussions. In this channel, the information technology group talks. In that channel, marketing meets. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
+<br> <br>
+Fair Pricing: If you're using Slack on a paid account and one of your team members hasn’t logged in within a 10-day active window, Slack refunds your money. 
+- Does the pricing model align with brand customer-centricity?
+- Does it surprise the user in positive way?
+- Is it likely that a customer will recommend the product? (Unusual things are often shared more.) 
 
 ### Key points
 1. A metric to keep in mind how much time do users spend plugged into the app? This is called activation rate. 
     - Slack's users, on average, spend 10 hours each weekday plugged into the application, which means for those who are already on it, getting work done increasingly looks like being in Slack. The CEO of Slack says this figure makes Slack worth more than its current valuation. 
-2. A metric called [Net Promoter Score](https://www.qualtrics.com/experience-management/customer/net-promoter-score/). Basically tell respondents give rating 0-10 and just ask the question "How likely is it that you will recommend app to friend or a colleague?". 9-10 Promoters, 7-8 Passives, 0-6 Detractors. Basically a measure of work of mouth which we need. 
+2. Measuring `Network effects' a condition in which every new user who joins makes the product stronger for everyone else. The metrics below ideal for word-of-mouth marketing or some shit. 
+    - A metric called NPS [Net Promoter Score](https://www.qualtrics.com/experience-management/customer/net-promoter-score/). Basically tell respondents give rating 0-10 and just ask the question "How likely is it that you will recommend app to friend or a colleague?". 9-10 Promoters, 7-8 Passives, 0-6 Detractors. Basically a measure of work of mouth which we need. 
+    - A metric called CSAT [Customer Satisfaction](https://www.qualtrics.com/experience-management/customer/what-is-csat/). Ask the question "How would you rate you overall satisfaction with the [goods/service] you received?" 1. Very unsatisfied 2. Unsatisfied 3. Neutral 4. Satisfied 5. Very satisfied
 3. A metric called the growth rate. How many users for some fixed unit of time. (Daily user count, and paid user count) 
 4. A metric conversion rate from free trial to paid 
     - Slack's conversion in 30%, which is an outlier A really good conversion rate for free-to-paid is 4%, like Dropbox. Awesome for them, but normal rates are more like 1%, and that’s if users are reasonably active. 
     - Why Slack so good? Probably design + marketing. 
-3. Apparently gold rush for companies making not terribly sexy but potentially lucrative office software adapted to how people work now -- from the phone around the clock passing info on the cloud.  
+5. Apparently gold rush for companies making not terribly sexy but potentially lucrative office software adapted to how people work now -- from the phone around the clock passing info on the cloud.  
 
 ### New Ideas?
 - Make each events its own `channel' so people can discuss the event, along with having a general chat for discussion as well. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
