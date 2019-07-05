@@ -39,10 +39,14 @@ Even inside the app the invitation CTA? (Call-to-Action) highlighted above all e
 
 *Slack is optimized for word-of-mouth.* Their philosophy  was to brand Slack upon the notion of a product that people love. And if people love something, they will tell their friends, colleagues and peers about it. So both design + implicit suggestions to suggest. 
 <br> <br>
-Give away so much value that your users can’t live without you. Make a product and experience amazing enough that they’ll want to tell all their friends about you. Make it easy for people to begin using your product and get friends and colleagues on it. Competitors might be able to clone basic features, but they can’t clone the community. Really highlight the invite/share link above all else and push it on the user to do this immediately through on-boarding and as they use the app. 
+Give away so much value that your users can’t live without you. Make a product and experience amazing enough that they’ll want to tell all their friends about you. Make it easy for people to begin using your product and get friends and colleagues on it. Competitors might be able to clone basic features, but they can’t clone the community. Really highlight the invite/share link above all else and push it on the user to do this immediately through on-boarding and as they use the app. <br> <br>
+
+##### Slack's Value Proposition
+Slack’s team communication has a very clear value proposition: it reduces the time and effort of team communication so everyone can get the info they need just in time. Thus, working feels more smooth and productive.'
+<img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Slack-market-and-product.png" /> <br>
+
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
-
 Companies pay $6.67 to $12.50 per month per user--allows different parts of a business to set up different channels for discussions. In this channel, the information technology group talks. In that channel, marketing meets. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
 <br> <br>
 Fair Pricing: If you're using Slack on a paid account and one of your team members hasn’t logged in within a 10-day active window, Slack refunds your money. 
