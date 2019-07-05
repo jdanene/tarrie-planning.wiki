@@ -15,8 +15,47 @@ Slack's market was the same of other existing apps like Yammer, Campfire, and Hi
 - **Customizable notifications and advanced search across Slack** 
     - Slack preserves every comment in one easily searchable archive, and all those messages now skip your dreaded inbox.
 
+#### Slacks Philosophy
+- **Onboarding is fast and frictionless** Takes three clicks to start using slack
+- **Fair Pricing** If you stop using they will return credits back
+- **Customer success** a team that advices/guides variety of customers to ensure they launch Slack successfully.
+#### Tips on Success from Slack 
+Becoming a viral product depends on
+- Your product becoming a part of users’ daily or regular routine (Measure this)
+- Making it easy to share and get more people on the platform (Link in event invites)
+
+Slack has an nice freemium option and easy-to-understand (read: transparent) pricing.The limitations of a free account don’t affect the user as they start using it; it’s only once Slack becomes an integral part of their workflow does it make sense to upgrade. By then you’re already hooked! Slack wants you to use their products until the ease of communication and functionality is a daily part of your life.
+<br>
+Limitations of a free account
+- Number of searchable messages locked at 10K
+- Only able to connect to 10 third party or custom integration
+- File storage limit at 5gb (*Notice that Dropbox does something similar, and Apple does this as well with the cloud storage*)
+
+*An important point is the fact that Slack is a tool for connecting teams. As soon as you enter the desktop app, you’re prompted to invite your team members. INVITING  TEAM MEMBERS IS ONE OF THE STEPS OF THE ONBOARDING JOURNEY!* <br>
+Even inside the app the invitation CTA? (Call-to-Action) highlighted above all else
+- Slack asks you to invite team members right off the bat.
+- They make it easy to share the invitation link.
+- You can invite users through a unique URL that can be shared through email, social media or on any website.
+This social media app is optimized for word-of-mouth. 
+
 #### Slacks Revenue model and why others failed
 Microsoft Yammer required users to use Microsoft 365 to access, and *MSFT 365 required users to pay and commit while Slack was free.* In fact, many potential users of Slack Utilized Google Docs because of this reason. Slack was able to get past reluctance by its *interface design, freemium model, and easy of use from tech cultured people to more traditional people.* 
+
+Companies pay $6.67 to $12.50 per month per user--allows different parts of a business to set up different channels for discussions. In this channel, the information technology group talks. In that channel, marketing meets. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
+
+### Key points
+1. A metric to keep in mind how much time do users spend plugged into the app? This is called activation rate. 
+    - Slack's users, on average, spend 10 hours each weekday plugged into the application, which means for those who are already on it, getting work done increasingly looks like being in Slack. The CEO of Slack says this figure makes Slack worth more than its current valuation. 
+2. A metric called [Net Promoter Score](https://www.qualtrics.com/experience-management/customer/net-promoter-score/). Basically tell respondents give rating 0-10 and just ask the question "How likely is it that you will recommend app to friend or a colleague?". 9-10 Promoters, 7-8 Passives, 0-6 Detractors. Basically a measure of work of mouth which we need. 
+3. A metric called the growth rate. How many users for some fixed unit of time. (Daily user count, and paid user count) 
+4. A metric conversion rate from free trial to paid 
+    - Slack's conversion in 30%, which is an outlier A really good conversion rate for free-to-paid is 4%, like Dropbox. Awesome for them, but normal rates are more like 1%, and that’s if users are reasonably active. 
+    - Why Slack so good? Probably design + marketing. 
+3. Apparently gold rush for companies making not terribly sexy but potentially lucrative office software adapted to how people work now -- from the phone around the clock passing info on the cloud.  
+
+### New Ideas?
+- Make each events its own `channel' so people can discuss the event, along with having a general chat for discussion as well. Anytime someone wants to alert you to something, he or she tags your name to a message, just as on Facebook. You can follow your colleagues' exchanges in real time, or you can come back to that conversation later.
+- Potential problem with copying Slack searchable archive, workers leave a record of chatter they may regret. We want users to have a lot of freedom on the type of groups they can create and what can be said w/in group chat...
 
  Links
 - [Slack Case Study 1](https://www.singlegrain.com/case-studies/growth-study-slack-the-fastest-business-app-growth-in-history/)
