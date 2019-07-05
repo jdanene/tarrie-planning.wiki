@@ -89,7 +89,7 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 - [Slack the `Email Killer' will change future of work](https://time.com/4092354/how-e-mail-killer-slack-will-change-the-future-of-work/)
 
 # HighKey
-HighKey is an app that allows the users to chat publicly with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. Highkey rates and identifies the best upcoming events and celebrations. 
+HighKey is an app that allows the users to chat publicly with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIFs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. Highkey rates and identifies the best upcoming events and celebrations. 
 <br>
 Students post events and others are able to find out what's happening on their campus -- the app identifies the hottest house parties throughout the week. In the main feed, they can see all events in chronological order. By licking the event window it takes them to detail page where they can find out location, party them, how many students going, organizer submit events and they take a look at each one and either approve or reject. 
 
@@ -128,6 +128,7 @@ A big part will be buying tickets in-app. Host are excited because they can chan
 * HighKey initial marketing strategy was brilliant. Find a few houses throwing parties in the first week that basically charge money at the door. Have these host post on highkey and then distribute 4k fliers. The host make money they tell other host, and students know to download highkey for the events they like
     - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. *With this strategy we should expect pickup of the app to be rapid, make sure server doesn't crash like it did for HighKey*
 * The form submission for HighKey is really simple and nice so a tutorial isn't needed but the color scheme of the app is just off. If you read the Slack Case Study the color scheme and feel were a huge issue, especially for enterprise software which is usual bland... Their color scheme verbatim matches a game and invokes certain feelings. 
+* If you look carefully at screenshots u will see a "fire" symbol indicating the event is fire. So highkey indicates the level of engagement with a symbol and I believe on the map as well. So people can see the "fire" parties around them. Kind of cool i guess. 
 * HighKey integrates snapchat features. So when you click an event you can see live stories of whats happening at the event, and they also have a snapchat like map where you can see different events going on and jump into the stories. 
 * HighKey lacks functionality if people are not on the other-side (as seen from the screen
     - Tarrie will atleast have a way to organize your email blasts and organize your event within your team/group. 
@@ -138,7 +139,12 @@ A big part will be buying tickets in-app. Host are excited because they can chan
         - The original group should have power on who can share what. 
             - So if you trust a group (or person) that you are connected to then that group and its members can share with whoever they want
             - If you don't trust a group (default setting) then if you share with a group only the subscribers of the group you are sharing with can see the event, the event can't be shared with others. 
-* HighKey reviews each event so that bullshit doesn't get posted.... im not sure we want or need this. 
-Link 
+* HighKey reviews each event so that bullshit doesn't get posted.... im not sure we want or need this. <br> <br>
+
+### Summary
+
+HighKey is solely a party/nightlife app and its main functionality is letting users know about parties. HighKey has a cool functionality letting users create a chatroom so that a group of friends can be notified about events and coordinate. The color scheme of HighKey seems off and there are a couple things HighKey could do better, however its repurpose  Snapchats map feature and "live feed" of user stories is nice. Since HighKey is leveraged towards party/nightlife the map feature naturally includes an indicator showing which parties are going off (again similar to SnapChat). Highkey distilled the key information needed in creating a party in its 'create events' form, and the form is clear and straight forward. 
+
+Links
 - [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
 -  [Highkey Social Media is a game changer](https://medium.com/@jwhitesidelaweekly/highkey-social-media-app-is-a-game-changing-innovation-d9f8fbe98829)
