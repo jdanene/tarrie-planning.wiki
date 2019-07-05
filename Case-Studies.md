@@ -89,7 +89,33 @@ Fair Pricing: If you're using Slack on a paid account and one of your team membe
 - [Slack the `Email Killer' will change future of work](https://time.com/4092354/how-e-mail-killer-slack-will-change-the-future-of-work/)
 
 # HighKey
-HighKey is an app that allows the users to chat publicily with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. 
+HighKey is an app that allows the users to chat publicly with other users nearby them and see events around users location. Once you have joined or created a chatroom, you can share comments and GIDs containing emojis and similar with chatroom you participate in. You can also share events to your friends, submit events and join events. Highkey rates and identifies the best upcoming events and celebrations. 
+<br><br>
 
-Picture below is upon first logging in
+Students post events and others are able to find out what's happening on their campus -- the app identifies the hottest house parties throughout the week. In the main feed, they can see all events in chronological order. By licking the event window it takes them to detail page where they can find out location, party them, how many students going, organizer submit events and they take a look at each one and either approve or reject. 
+
+Picture below is upon first logging in <br>
 <img src="https://i.imgur.com/fzIhFJI.jpg" width="200" height="400" />
+- overall the color scheme looks pretty wack but it is simple. There are two options create an event in the top right, and a link to the highkey page on instagram. 
+- If I were at USC I would probably be able to see events happening this week, but jumping around in time does not seem to be a functionality. So, it seems that the events that this app supports are for the short/immediate time horizon. 
+- Notice that HighKey does not tell you to add friends or contacts or promote and doesn't seem to have a on-boarding process. This functionality could really help its 'word-of-mouth' channel as indicated by Slack
+<img src="https://www.singlegrain.com/wp-content/uploads/2019/01/Screen-Shot-2018-10-03-at-7.15.18-AM.png" width="200" height="400" />
+- Its just a really simple design really. 
+
+## Facts about HighKey
+- In the first semester the app reached over half the undergraduate population with more then 10K active users so 50% campus saturation. 
+- 25% of users log on daily almost 70% use it weekly w/ no churn (so long duration users)
+
+## How HighKey Launched
+Tested on a few house parties (Greek Organizations) that were getting around 30 people to come when advertising on FB. They put up 4k flyers at USC and that's how they got their first 600 users. They all went to first party posted on HighKey - thats how 700 people showed up. The host made extra revneue and they talked about it to other hosts and event submissions started coming in. For students there was fear of missing out, especially in first few weeks of semester. So once events on Highkey were the ones that were popular, they knew to download the app. 
+
+***Mechanism for notifications w/o overloading people***
+Thursdays, Fridays, Saturdays are main party days so people come to highkey then, on Wednesday most parties are submitted to the app and then they send out push notifications for the next four days to users. When this happens people stop what they are doing and start talking about events-- Highkey is part of the campus ecosystem. They send one more notification with featured events that are ranked. <br> <br>
+
+They are thinking about features were you can engage with friends and plan your time together, because the app is sticker when you have friends using it. 
+
+***Monetization***
+A big part will be buying tickets in-app. Host are excited because they can change ticket prices based on demand. They are expanded to other schools primarily focusing on party schools, and their next target is University of Alabama. They will likely expand into night life more broadly at some point. In La, they have clubs, bars, and concerts interested in Highkey and want to post events on the app. THey feel it a natural transition for users to stay with Highkey once they graduate. 
+
+Link 
+- [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
