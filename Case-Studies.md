@@ -116,5 +116,14 @@ They are thinking about features were you can engage with friends and plan your 
 ***Monetization***
 A big part will be buying tickets in-app. Host are excited because they can change ticket prices based on demand. They are expanded to other schools primarily focusing on party schools, and their next target is University of Alabama. They will likely expand into night life more broadly at some point. In La, they have clubs, bars, and concerts interested in Highkey and want to post events on the app. THey feel it a natural transition for users to stay with Highkey once they graduate. 
 
+### Takeaways + Thoughts?
+* HighKey has a clear route in what schools it will target -- Party schools. Hence, their next target being University of Alabama. 
+    - We should probably target schools similar to Northwestern, prep-schools top 25. 
+* HighKey focuses a week in advance and on a specific subsection of events: parties + nightlife
+    - The events posted on ours have little focus its organic and allowed free range
+* HighKey initial marketing strategy was brilliant. Find a few houses throwing parties in the first week that basically charge money at the door. Have these host post on highkey and then distribute 4k fliers. The host make money they tell other host, and students know to download highkey for the events they like
+    - We should find events that we think students will be interested in. Parties, seminars on buzzy-topics like Machine Learning, anything we have to brainstorm. Contact the leaders of these events and work something out. 
+
 Link 
 - [Building a social app w/ 50% saturation](https://medium.com/@justinemoore_85088/building-a-social-app-with-50-campus-saturation-with-vili-vaananen-highkey-85717011283c) 
+-  [Highkey Social Media is a game changer](https://medium.com/@jwhitesidelaweekly/highkey-social-media-app-is-a-game-changing-innovation-d9f8fbe98829)
