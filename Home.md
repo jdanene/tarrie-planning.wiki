@@ -3,9 +3,7 @@ Welcome to the tarrie-planning wiki!
 
 
 ## Competitors
-- HighKey at USC **(major competitor)** ‘Taken Jidè’
-    - A really nice form/walk-through for creating an event -- both the design and logical information that it gets are nice. 
-    - A snapchat/insta type feature so people can see what's going on at the event as it is happening. 
+- HighKey at USC **(major competitor)** `Taken by Jidè`
 - Basecamp at USC
 - CampusGroups at Berkeley. 
 - EventBrite
