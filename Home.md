@@ -6,7 +6,9 @@ Welcome to the tarrie-planning wiki!
 - HighKey at USC **(major competitor)** `Taken by Jidè`
 - Basecamp at USC
 - CampusGroups at Berkeley. 
-- EventBrite
+- EventBrite. 
+    - allows people to host ticketed events
+- meetup
 - Google Groups (For Email Blasting)
     -logical information that it gets are nice. 
 - Microsoft Teams + Outlook 
