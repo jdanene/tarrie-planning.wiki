@@ -42,3 +42,7 @@ Welcome to the tarrie-planning wiki!
     - [12 factor- in plain ole' english](http://www.clearlytech.com/2014/01/04/12-factor-apps-plain-english/)
 - [Agile Link](http://www.agilenutshell.com/videos)
     -  Taken from EECS 394 with Reisbeck. There's definitely more concise links that can give you the gist of it floating around, and in fact I have not watched one of the videos. I watched a 45min video provided to me by IBM, but I'll probably watch some more before we start coding again, and I was considering this link as a candidate. 
+
+# Wishlist
+- [Medium] Look at the end of a email jimmy@northwestern.edu. This is the network automatically have access to. To gain access to another network use Tinder/Unilad confirmation with the other email address. So we could have access to the IBM employees network and the Northwestern network. Option to post event publicly, in northwestern, or private-invite only. 
+- [Hard] allow for tickets and process tickets through tarrie
