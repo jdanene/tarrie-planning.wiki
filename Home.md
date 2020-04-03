@@ -3,7 +3,7 @@ Welcome to the tarrie-planning wiki!
 
 
 ## Competitors
-- HighKey at USC **(major competitor)** `Taken by Jidè`
+- Hig$h_Key| at USC `Taken by Jidè`
 - Basecamp at USC
 - CampusGroups at Berkeley. 
 - EventBrite. 
