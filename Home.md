@@ -1,6 +1,7 @@
 Welcome to the tarrie-planning wiki!
 
 
+Tarrie is an event centric platform that allows users to access, manage, and share information about events within a group.Tarrie seamlessly merges the virtual and the physical world, and provides more localized direct connections bringing communities together, in an intimate, safe, and affordable way.  
 
 ## Competitors
 - Hig$h_Key| at USC `Taken by Jidè`
